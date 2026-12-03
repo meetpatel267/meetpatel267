@@ -1,0 +1,1761 @@
+<!DOCTYPE html>
+<html lang="gu" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>શુભ હવન અને પ્રીતિ ભોજન (ભોજન સમારંભ) — સંજયકુમાર રણછોડભાઈ પટેલ</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Noto Serif Gujarati, Noto Sans Gujarati & Noto Serif Devanagari -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@500;600;700&family=Noto+Serif+Gujarati:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            saffron: '#E65100',
+            marigold: '#FFB300',
+            maroon: '#6A1B1A',
+            maroonDark: '#480F0E',
+            gold: '#D4AF37',
+            goldLight: '#F3E5AB',
+            parchment: '#FFFDF7',
+            parchmentWarm: '#FDF7E7',
+          },
+          fontFamily: {
+            cinzel: ['Noto Serif Gujarati', 'serif'],
+            playfair: ['Noto Serif Gujarati', 'serif'],
+            poppins: ['Noto Sans Gujarati', 'sans-serif'],
+            sanskrit: ['Noto Serif Devanagari', 'serif'],
+          },
+          boxShadow: {
+            auspicious: '0 10px 35px -5px rgba(106, 27, 26, 0.12), 0 4px 16px -4px rgba(212, 175, 55, 0.25)',
+            glowHover: '0 18px 45px -8px rgba(230, 81, 0, 0.28), 0 0 25px rgba(255, 179, 0, 0.35)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Base Parchment Texture & Subtle Mandala Watermark */
+    html,
+    body {
+      touch-action: pan-y;
+      -webkit-tap-highlight-color: transparent;
+      overscroll-behavior-y: contain;
+    }
+
+    body {
+      background-color: #FFFDF7;
+      color: #3B1810;
+      font-family: 'Noto Sans Gujarati', sans-serif;
+      overflow-x: hidden;
+      background-image:
+        radial-gradient(circle at 15% 15%, rgba(255, 179, 0, 0.07) 0%, transparent 45%),
+        radial-gradient(circle at 85% 35%, rgba(230, 81, 0, 0.06) 0%, transparent 45%),
+        radial-gradient(circle at 50% 85%, rgba(212, 175, 55, 0.09) 0%, transparent 50%);
+    }
+
+    /* Interactive Touch Optimization: Eliminate 300ms delay & sticky mobile hover */
+    button,
+    a,
+    input,
+    select,
+    textarea,
+    label[role="button"],
+    .touch-target {
+      -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
+    }
+
+    button:active,
+    a:active,
+    .touch-press:active {
+      transform: scale(0.98) !important;
+    }
+
+    /* Decorative Arch & Temple Border Frame */
+    .ornate-card {
+      background: linear-gradient(180deg, #FFFFFF 0%, #FFFDF7 100%);
+      border: 1.5px solid rgba(212, 175, 55, 0.55);
+      position: relative;
+      transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease, border-color 0.4s ease;
+    }
+
+    .ornate-card::before {
+      content: '';
+      position: absolute;
+      inset: 6px;
+      border: 1px solid rgba(212, 175, 55, 0.28);
+      border-radius: inherit;
+      pointer-events: none;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .ornate-card:hover {
+        transform: translateY(-6px);
+        border-color: #E65100;
+        box-shadow: 0 20px 45px -10px rgba(230, 81, 0, 0.22), 0 0 28px rgba(255, 179, 0, 0.32);
+      }
+    }
+
+    /* Curtain Opening Transition */
+    #curtain {
+      touch-action: none;
+      -webkit-tap-highlight-color: transparent;
+      transition: opacity 1.05s cubic-bezier(0.4, 0, 0.2, 1), visibility 1.05s ease;
+    }
+    #curtain * {
+      pointer-events: none;
+    }
+    #curtain-left,
+    #curtain-right {
+      transition: transform 1.15s cubic-bezier(0.77, 0, 0.175, 1);
+    }
+    #curtain-center-emblem {
+      transition: transform 0.85s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.7s ease;
+    }
+    .curtain-opened #curtain-left {
+      transform: translateX(-102%);
+    }
+    .curtain-opened #curtain-right {
+      transform: translateX(102%);
+    }
+    .curtain-opened #curtain-center-emblem {
+      transform: scale(1.15);
+      opacity: 0;
+    }
+    .curtain-opened {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none !important;
+    }
+
+    /* Floating Audio Toggle Safe Area & High Priority Tap Layer */
+    #audio-toggle {
+      z-index: 950;
+      pointer-events: auto;
+      touch-action: manipulation;
+      min-height: 48px;
+      bottom: calc(1.1rem + env(safe-area-inset-bottom, 0px));
+      right: calc(1.1rem + env(safe-area-inset-right, 0px));
+    }
+
+    /* Map Touch Scroll Guard */
+    .map-wrapper.map-locked iframe {
+      pointer-events: none;
+    }
+    .map-wrapper.map-unlocked iframe {
+      pointer-events: auto;
+    }
+    .map-wrapper.map-unlocked .map-touch-guard {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    /* Gentle Sacred Aura Pulse */
+    @keyframes sacredPulse {
+      0%, 100% {
+        transform: scale(1);
+        filter: drop-shadow(0 0 14px rgba(255, 179, 0, 0.55));
+      }
+      50% {
+        transform: scale(1.04);
+        filter: drop-shadow(0 0 26px rgba(212, 175, 55, 0.85));
+      }
+    }
+    .sacred-glow {
+      animation: sacredPulse 3.6s ease-in-out infinite;
+    }
+
+    @keyframes slowRotate {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .mandala-spin {
+      animation: slowRotate 65s linear infinite;
+    }
+
+    /* Scroll Reveal Animations */
+    .reveal-section {
+      opacity: 0;
+      transform: translateY(32px);
+      transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-section.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Audio Equalizer Bars */
+    @keyframes soundWave {
+      0%, 100% { height: 6px; }
+      50% { height: 18px; }
+    }
+    .wave-bar {
+      width: 3px;
+      background-color: #FFFDF7;
+      border-radius: 9999px;
+      transition: height 0.2s ease;
+    }
+    .audio-playing .wave-bar:nth-child(1) { animation: soundWave 0.9s ease-in-out infinite 0.0s; }
+    .audio-playing .wave-bar:nth-child(2) { animation: soundWave 0.9s ease-in-out infinite 0.25s; }
+    .audio-playing .wave-bar:nth-child(3) { animation: soundWave 0.9s ease-in-out infinite 0.5s; }
+    .audio-playing .wave-bar:nth-child(4) { animation: soundWave 0.9s ease-in-out infinite 0.15s; }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FFFDF7;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #D4AF37;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #E65100;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-marigold/30 selection:text-maroon">
+
+  <!-- Ambient Marigold Petals & Glowing Embers Canvas -->
+  <canvas id="ambient-canvas" class="fixed inset-0 w-full h-full pointer-events-none z-20"></canvas>
+
+  <!-- Celebratory Flower Shower Canvas (Triggered on RSVP) -->
+  <canvas id="celebration-canvas" class="fixed inset-0 w-full h-full pointer-events-none z-50"></canvas>
+
+  <!-- ===================================================================== -->
+  <!-- OPENING CURTAIN / ENVELOPE REVEAL OVERLAY                             -->
+  <!-- ===================================================================== -->
+  <div
+    id="curtain"
+    role="button"
+    tabindex="0"
+    aria-label="શુભ હવન આમંત્રણ પત્રિકા ખોલો"
+    class="fixed inset-0 z-40 flex items-center justify-center cursor-pointer select-none overflow-hidden"
+  >
+    <!-- Left Velvet Maroon Curtain Panel -->
+    <div
+      id="curtain-left"
+      class="absolute inset-y-0 left-0 w-1/2 bg-gradient-to-br from-maroonDark via-maroon to-[#541312] border-r-2 border-gold/60 shadow-2xl flex items-center justify-end overflow-hidden"
+    >
+      <!-- Subtle Gold Damask / Paisley Pattern Overlay -->
+      <div
+        class="absolute inset-0 opacity-15"
+        style="background-image: radial-gradient(#D4AF37 1.2px, transparent 1.2px); background-size: 24px 24px;"
+      ></div>
+      <div class="w-4 h-full bg-gradient-to-r from-transparent via-gold/30 to-gold/50"></div>
+    </div>
+
+    <!-- Right Velvet Maroon Curtain Panel -->
+    <div
+      id="curtain-right"
+      class="absolute inset-y-0 right-0 w-1/2 bg-gradient-to-bl from-maroonDark via-maroon to-[#541312] border-l-2 border-gold/60 shadow-2xl flex items-center justify-start overflow-hidden"
+    >
+      <div
+        class="absolute inset-0 opacity-15"
+        style="background-image: radial-gradient(#D4AF37 1.2px, transparent 1.2px); background-size: 24px 24px;"
+      ></div>
+      <div class="w-4 h-full bg-gradient-to-l from-transparent via-gold/30 to-gold/50"></div>
+    </div>
+
+    <!-- Center Sacred Kalash & Om Seal -->
+    <div
+      id="curtain-center-emblem"
+      class="relative z-10 flex flex-col items-center text-center px-6 max-w-md"
+    >
+      <!-- Rotating Mandala Ring Behind Kalash -->
+      <div class="relative w-52 h-52 sm:w-60 sm:h-60 flex items-center justify-center mb-6">
+        <svg
+          class="absolute inset-0 w-full h-full text-gold/35 mandala-spin"
+          viewBox="0 0 200 200"
+          fill="none"
+        >
+          <circle cx="100" cy="100" r="92" stroke="currentColor" stroke-width="1.2" stroke-dasharray="4 4" />
+          <circle cx="100" cy="100" r="80" stroke="currentColor" stroke-width="1.5" />
+          <g stroke="currentColor" stroke-width="1">
+            <polygon points="100,8 112,35 88,35" />
+            <polygon points="100,192 112,165 88,165" />
+            <polygon points="8,100 35,88 35,112" />
+            <polygon points="192,100 165,88 165,112" />
+            <polygon points="35,35 60,46 46,60" />
+            <polygon points="165,165 140,154 154,140" />
+            <polygon points="165,35 154,60 140,46" />
+            <polygon points="35,165 46,140 60,154" />
+          </g>
+        </svg>
+
+        <!-- Sacred Auspicious Kalash with Coconut, Mango Leaves & Om SVG -->
+        <div class="relative w-36 h-36 sm:w-40 sm:h-40 rounded-full bg-gradient-to-b from-maroonDark/90 to-maroon border-2 border-gold shadow-2xl flex items-center justify-center sacred-glow">
+          <svg class="w-24 h-24 sm:w-28 sm:h-28" viewBox="0 0 120 120" fill="none">
+            <!-- Mango Leaves -->
+            <path d="M44 48 C26 38, 22 25, 34 22 C44 20, 50 35, 52 46 Z" fill="#2E7D32" stroke="#D4AF37" stroke-width="1.2"/>
+            <path d="M76 48 C94 38, 98 25, 86 22 C76 20, 70 35, 68 46 Z" fill="#2E7D32" stroke="#D4AF37" stroke-width="1.2"/>
+            <path d="M48 45 C36 28, 38 14, 48 16 C56 18, 56 34, 56 45 Z" fill="#388E3C" stroke="#D4AF37" stroke-width="1.2"/>
+            <path d="M72 45 C84 28, 82 14, 72 16 C64 18, 64 34, 64 45 Z" fill="#388E3C" stroke="#D4AF37" stroke-width="1.2"/>
+            <!-- Sacred Coconut (Shrifal) -->
+            <ellipse cx="60" cy="34" rx="13" ry="16" fill="#795548" stroke="#D4AF37" stroke-width="1.5"/>
+            <path d="M53 26 Q60 22 67 26" stroke="#FFB300" stroke-width="1.5" stroke-linecap="round"/>
+            <!-- Kalash Neck & Rim -->
+            <path d="M43 48 L77 48 L72 56 L48 56 Z" fill="url(#goldGrad)" stroke="#6A1B1A" stroke-width="1"/>
+            <!-- Kalash Pot Belly -->
+            <path
+              d="M48 56 C30 64, 30 92, 46 102 L74 102 C90 92, 90 64, 72 56 Z"
+              fill="url(#kalashGrad)"
+              stroke="#D4AF37"
+              stroke-width="1.8"
+            />
+            <!-- Kalash Base -->
+            <path d="M44 102 L76 102 L80 108 L40 108 Z" fill="url(#goldGrad)" />
+            <!-- Decorative Band -->
+            <path d="M35 76 Q60 83 85 76" stroke="#D4AF37" stroke-width="1.6" fill="none"/>
+            <!-- Sacred Om Symbol on Kalash -->
+            <text
+              x="60"
+              y="88"
+              text-anchor="middle"
+              fill="#FFFDF7"
+              font-family="Noto Serif Devanagari, serif"
+              font-size="21"
+              font-weight="700"
+            >ॐ</text>
+            <defs>
+              <linearGradient id="kalashGrad" x1="35" y1="56" x2="85" y2="102" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FFB300"/>
+                <stop offset="50%" stop-color="#E65100"/>
+                <stop offset="100%" stop-color="#B71C1C"/>
+              </linearGradient>
+              <linearGradient id="goldGrad" x1="40" y1="48" x2="80" y2="108" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#F3E5AB"/>
+                <stop offset="50%" stop-color="#D4AF37"/>
+                <stop offset="100%" stop-color="#AA8219"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+      </div>
+
+      <div class="space-y-1 mb-3">
+        <p class="font-sanskrit text-goldLight text-xl sm:text-2xl tracking-wide drop-shadow">
+          ॥ ॐ श्री गणेशाय नमः ॥
+        </p>
+        <p class="font-cinzel text-marigold text-lg sm:text-xl font-bold tracking-wide drop-shadow">
+          ॥ ॐ શ્રી ઉમિયા માતાય નમઃ ॥
+        </p>
+      </div>
+      <h2 class="font-cinzel text-white text-xl sm:text-2xl md:text-3xl font-bold tracking-wide mb-2 leading-snug">
+        સંજયકુમાર રણછોડભાઈ પટેલ
+      </h2>
+      <p class="text-goldLight/95 text-sm sm:text-base tracking-wide mb-6">
+        આપશ્રીને સહર્ષ આમંત્રણ પાઠવે છે
+      </p>
+
+      <!-- Open Invitation Pill Button -->
+      <div class="inline-flex items-center justify-center gap-2.5 min-h-[48px] px-6 py-3 rounded-full bg-gradient-to-r from-gold via-[#E8C547] to-gold text-maroonDark font-semibold text-sm sm:text-base shadow-lg">
+        <span>નિમંત્રણ ખોલવા માટે અહીં ક્લિક કરો</span>
+        <svg class="w-4 h-4 animate-bounce shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- FLOATING AUDIO TOGGLE BUTTON (BOTTOM-RIGHT WITH SAFE-AREA INSETS)      -->
+  <!-- ===================================================================== -->
+  <button
+    id="audio-toggle"
+    type="button"
+    aria-label="મધુર સંગીત ચાલુ કે બંધ કરો"
+    title="મધુર સિતાર અને બાંસુરી સંગીત ચાલુ/બંધ કરો"
+    class="fixed flex items-center gap-2.5 px-4 py-3 rounded-full bg-maroon text-parchment border-2 border-gold shadow-xl active:bg-saffron md:hover:bg-saffron transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-marigold"
+  >
+    <div id="audio-waves" class="flex items-center gap-1 h-5 pointer-events-none">
+      <span class="wave-bar h-1.5"></span>
+      <span class="wave-bar h-1.5"></span>
+      <span class="wave-bar h-1.5"></span>
+      <span class="wave-bar h-1.5"></span>
+    </div>
+    <span id="audio-label" class="text-xs sm:text-sm font-medium tracking-wide pointer-events-none">સંગીત બંધ</span>
+  </button>
+
+  <!-- ===================================================================== -->
+  <!-- MAIN DIGITAL INVITATION CONTENT                                       -->
+  <!-- ===================================================================== -->
+  <main class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+
+    <!-- Outer Decorative Temple Frame Container -->
+    <div class="relative rounded-3xl border-2 border-gold/60 bg-parchment/90 backdrop-blur-sm shadow-auspicious px-5 py-10 sm:px-12 sm:py-16 overflow-hidden">
+
+      <!-- Corner Floral/Mandala SVG Ornaments -->
+      <svg class="absolute top-3 left-3 w-14 h-14 sm:w-20 sm:h-20 text-gold/55 pointer-events-none" viewBox="0 0 100 100" fill="none">
+        <path d="M4 96 V24 C4 12 12 4 24 4 H96" stroke="currentColor" stroke-width="2.5"/>
+        <path d="M12 96 V28 C12 18 18 12 28 12 H96" stroke="currentColor" stroke-width="1"/>
+        <circle cx="24" cy="24" r="6" fill="currentColor" fill-opacity="0.35"/>
+        <path d="M24 10 C28 18, 36 20, 38 24 C30 28, 28 36, 24 38 C20 30, 12 28, 10 24 C18 20, 20 12, 24 10 Z" fill="currentColor"/>
+      </svg>
+      <svg class="absolute top-3 right-3 w-14 h-14 sm:w-20 sm:h-20 text-gold/55 pointer-events-none transform scale-x-[-1]" viewBox="0 0 100 100" fill="none">
+        <path d="M4 96 V24 C4 12 12 4 24 4 H96" stroke="currentColor" stroke-width="2.5"/>
+        <path d="M12 96 V28 C12 18 18 12 28 12 H96" stroke="currentColor" stroke-width="1"/>
+        <circle cx="24" cy="24" r="6" fill="currentColor" fill-opacity="0.35"/>
+        <path d="M24 10 C28 18, 36 20, 38 24 C30 28, 28 36, 24 38 C20 30, 12 28, 10 24 C18 20, 20 12, 24 10 Z" fill="currentColor"/>
+      </svg>
+      <svg class="absolute bottom-3 left-3 w-14 h-14 sm:w-20 sm:h-20 text-gold/55 pointer-events-none transform scale-y-[-1]" viewBox="0 0 100 100" fill="none">
+        <path d="M4 96 V24 C4 12 12 4 24 4 H96" stroke="currentColor" stroke-width="2.5"/>
+        <path d="M12 96 V28 C12 18 18 12 28 12 H96" stroke="currentColor" stroke-width="1"/>
+        <circle cx="24" cy="24" r="6" fill="currentColor" fill-opacity="0.35"/>
+        <path d="M24 10 C28 18, 36 20, 38 24 C30 28, 28 36, 24 38 C20 30, 12 28, 10 24 C18 20, 20 12, 24 10 Z" fill="currentColor"/>
+      </svg>
+      <svg class="absolute bottom-3 right-3 w-14 h-14 sm:w-20 sm:h-20 text-gold/55 pointer-events-none transform scale-[-1]" viewBox="0 0 100 100" fill="none">
+        <path d="M4 96 V24 C4 12 12 4 24 4 H96" stroke="currentColor" stroke-width="2.5"/>
+        <path d="M12 96 V28 C12 18 18 12 28 12 H96" stroke="currentColor" stroke-width="1"/>
+        <circle cx="24" cy="24" r="6" fill="currentColor" fill-opacity="0.35"/>
+        <path d="M24 10 C28 18, 36 20, 38 24 C30 28, 28 36, 24 38 C20 30, 12 28, 10 24 C18 20, 20 12, 24 10 Z" fill="currentColor"/>
+      </svg>
+
+      <!-- ================================================================= -->
+      <!-- 1. HERO SECTION                                                   -->
+      <!-- ================================================================= -->
+      <section class="text-center max-w-3xl mx-auto pt-2 pb-12 reveal-section is-visible">
+        <!-- Sacred Ganesha / Swastika & Om Emblem -->
+        <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-gradient-to-br from-saffron to-maroon text-goldLight border-2 border-gold shadow-md mb-4">
+          <span class="font-sanskrit text-3xl font-bold leading-none">ॐ</span>
+        </div>
+
+        <!-- Sanskrit & Gujarati Sacred Invocations -->
+        <div class="space-y-1.5 mb-3">
+          <p class="font-sanskrit text-maroon text-xl sm:text-2xl md:text-3xl font-semibold tracking-wide">
+            ॥ ॐ श्री गणेशाय नमः ॥
+          </p>
+          <p class="font-cinzel text-saffron text-lg sm:text-2xl md:text-[26px] font-bold tracking-wide">
+            ॥ ॐ શ્રી ઉમિયા માતાય નમઃ ॥
+          </p>
+        </div>
+
+        <!-- Ornamental Gold Divider -->
+        <div class="flex items-center justify-center gap-3 my-4">
+          <span class="h-[1.5px] w-16 sm:w-24 bg-gradient-to-r from-transparent to-gold"></span>
+          <svg class="w-5 h-5 text-saffron" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z" />
+          </svg>
+          <span class="h-[1.5px] w-16 sm:w-24 bg-gradient-to-l from-transparent to-gold"></span>
+        </div>
+
+        <!-- Invitation Prelude -->
+        <p class="font-playfair text-lg sm:text-xl text-maroon/90 mt-5 mb-3">
+          આપશ્રીને સહપરિવાર ભાવભર્યું આમંત્રણ છે
+        </p>
+
+        <!-- Main Ceremony Title -->
+        <h1 class="font-cinzel text-3xl sm:text-5xl md:text-6xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-maroon via-saffron to-maroon leading-snug py-1">
+          શુભ હવન અને પ્રીતિ ભોજન (ભોજન સમારંભ)
+        </h1>
+
+        <!-- Host Attribution -->
+        <div class="mt-5 inline-block px-6 py-2.5 rounded-full bg-parchmentWarm border border-gold/50">
+          <p class="font-playfair text-base sm:text-xl text-maroon font-medium">
+            નિમંત્રક: <span class="font-cinzel font-bold text-saffron">સંજયકુમાર રણછોડભાઈ પટેલ</span>
+          </p>
+        </div>
+
+        <!-- Auspicious Date Highlight Pill -->
+        <div class="mt-7 flex flex-wrap items-center justify-center gap-3 text-sm sm:text-base font-medium text-maroon">
+          <span class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl bg-maroon text-parchment shadow-sm">
+            <svg class="w-4 h-4 text-marigold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+              <line x1="16" y1="2" x2="16" y2="6" />
+              <line x1="8" y1="2" x2="8" y2="6" />
+              <line x1="3" y1="10" x2="21" y2="10" />
+            </svg>
+            <span>રવિવાર, ૧૩ ડિસેમ્બર ૨૦૨૬</span>
+          </span>
+          <span class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl bg-marigold/20 text-maroon border border-marigold/60">
+            <svg class="w-4 h-4 text-saffron" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="10" />
+              <polyline points="12 6 12 12 16 14" />
+            </svg>
+            <span>સવારે ૯:૦૦ કલાકથી</span>
+          </span>
+        </div>
+      </section>
+
+      <!-- Section Divider -->
+      <div class="flex items-center justify-center gap-4 my-4">
+        <span class="h-[1px] flex-1 max-w-[140px] bg-gradient-to-r from-transparent to-gold/70"></span>
+        <span class="text-gold text-lg">❖</span>
+        <span class="h-[1px] flex-1 max-w-[140px] bg-gradient-to-l from-transparent to-gold/70"></span>
+      </div>
+
+      <!-- ================================================================= -->
+      <!-- 2. LIVE COUNTDOWN TIMER                                           -->
+      <!-- ================================================================= -->
+      <section aria-labelledby="countdown-heading" class="py-10 text-center reveal-section">
+        <p class="text-sm sm:text-base text-saffron font-semibold mb-1">
+          શુભ મુહૂર્તનો પ્રારંભ થવામાં બાકી સમય
+        </p>
+        <h2 id="countdown-heading" class="font-cinzel text-2xl sm:text-3xl font-bold text-maroon mb-7">
+          પવિત્ર માંગલિક પ્રસંગની ઘડીઓ
+        </h2>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-5 max-w-2xl mx-auto">
+          <!-- Days -->
+          <div class="rounded-2xl bg-gradient-to-b from-maroon to-maroonDark text-parchment p-4 sm:p-6 border-2 border-gold shadow-lg transform transition hover:scale-105">
+            <div id="cd-days" class="font-cinzel text-3xl sm:text-5xl font-bold text-marigold tabular-nums">
+              00
+            </div>
+            <div class="text-sm sm:text-base text-goldLight/95 mt-1.5 font-medium">
+              દિવસ
+            </div>
+          </div>
+
+          <!-- Hours -->
+          <div class="rounded-2xl bg-gradient-to-b from-maroon to-maroonDark text-parchment p-4 sm:p-6 border-2 border-gold shadow-lg transform transition hover:scale-105">
+            <div id="cd-hours" class="font-cinzel text-3xl sm:text-5xl font-bold text-marigold tabular-nums">
+              00
+            </div>
+            <div class="text-sm sm:text-base text-goldLight/95 mt-1.5 font-medium">
+              કલાક
+            </div>
+          </div>
+
+          <!-- Minutes -->
+          <div class="rounded-2xl bg-gradient-to-b from-maroon to-maroonDark text-parchment p-4 sm:p-6 border-2 border-gold shadow-lg transform transition hover:scale-105">
+            <div id="cd-minutes" class="font-cinzel text-3xl sm:text-5xl font-bold text-marigold tabular-nums">
+              00
+            </div>
+            <div class="text-sm sm:text-base text-goldLight/95 mt-1.5 font-medium">
+              મિનિટ
+            </div>
+          </div>
+
+          <!-- Seconds -->
+          <div class="rounded-2xl bg-gradient-to-b from-saffron to-[#BF360C] text-parchment p-4 sm:p-6 border-2 border-gold shadow-lg transform transition hover:scale-105">
+            <div id="cd-seconds" class="font-cinzel text-3xl sm:text-5xl font-bold text-white tabular-nums">
+              00
+            </div>
+            <div class="text-sm sm:text-base text-goldLight mt-1.5 font-medium">
+              સેકન્ડ
+            </div>
+          </div>
+        </div>
+        <p id="countdown-status" class="text-xs sm:text-sm text-maroon/75 mt-4 font-medium">
+          ૧૩ ડિસેમ્બર ૨૦૨૬ • સવારે ૯:૦૦ કલાકે
+        </p>
+      </section>
+
+      <!-- Section Divider -->
+      <div class="flex items-center justify-center gap-4 my-4">
+        <span class="h-[1px] flex-1 max-w-[140px] bg-gradient-to-r from-transparent to-gold/70"></span>
+        <span class="text-gold text-lg">❖</span>
+        <span class="h-[1px] flex-1 max-w-[140px] bg-gradient-to-l from-transparent to-gold/70"></span>
+      </div>
+
+      <!-- ================================================================= -->
+      <!-- 3. EVENT SCHEDULE CARDS                                           -->
+      <!-- ================================================================= -->
+      <section aria-labelledby="schedule-heading" class="py-10 reveal-section">
+        <div class="text-center mb-9">
+          <p class="text-sm sm:text-base text-saffron font-semibold mb-1">
+            માંગલિક કાર્યક્રમની રૂપરેખા
+          </p>
+          <h2 id="schedule-heading" class="font-cinzel text-2xl sm:text-3xl font-bold text-maroon">
+            પવિત્ર યજ્ઞ અને પ્રીતિ ભોજન
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 max-w-4xl mx-auto">
+          <!-- Card 1: Pavitra Havan -->
+          <article class="ornate-card rounded-3xl p-7 sm:p-9 text-center flex flex-col items-center justify-between group">
+            <div>
+              <!-- Sacred Havan Kund Fire Icon -->
+              <div class="w-16 h-16 mx-auto mb-5 rounded-2xl bg-gradient-to-br from-marigold/25 to-saffron/20 border border-gold flex items-center justify-center text-saffron group-hover:scale-110 transition-transform duration-300">
+                <svg class="w-9 h-9" viewBox="0 0 48 48" fill="none">
+                  <!-- Sacred Agni Flame -->
+                  <path
+                    d="M24 6C24 6 33 14 33 22C33 27 29 30 24 30C19 30 15 27 15 22C15 17 19 13 21 11C21 15 23 16 24 16C22 12 24 6 24 6Z"
+                    fill="#E65100"
+                  />
+                  <path
+                    d="M24 14C24 14 28 18 28 22.5C28 25.2 26.2 27 24 27C21.8 27 20 25.2 20 22.5C20 19.5 24 14 24 14Z"
+                    fill="#FFB300"
+                  />
+                  <!-- Stepped Havan Kund Altar -->
+                  <rect x="10" y="30" width="28" height="4" rx="1" fill="#6A1B1A" />
+                  <rect x="13" y="34" width="22" height="4" rx="1" fill="#8E2423" />
+                  <rect x="16" y="38" width="16" height="4" rx="1" fill="#D4AF37" />
+                </svg>
+              </div>
+
+              <h3 class="font-cinzel text-2xl font-bold text-maroon mb-2">
+                પવિત્ર હવન
+              </h3>
+
+              <div class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-saffron/10 text-saffron font-semibold text-sm mb-3 border border-saffron/25">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 12 12 16 14" />
+                </svg>
+                <span>સમય: સવારે ૯:૦૦ કલાકથી</span>
+              </div>
+
+              <p class="text-xs sm:text-sm font-semibold text-maroon mb-3">
+                📍 શુભ કેન્ડિડ સોસાયટી, બ્લોક - D1, ફ્લેટ - 401, કુડાસણ
+              </p>
+
+              <p class="text-maroon/85 text-sm sm:text-base leading-relaxed">
+                સુખ, શાંતિ, સમૃદ્ધિ અને ઈશ્વરીય આશીર્વાદ અર્થે પવિત્ર વૈદિક અગ્નિ હવન.
+              </p>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-gold/30 w-full text-xs sm:text-sm text-gold font-semibold">
+              વૈદિક મંત્રોચ્ચાર અને પૂર્ણાહુતિ
+            </div>
+          </article>
+
+          <!-- Card 2: Priti Bhoj (Lunch) -->
+          <article class="ornate-card rounded-3xl p-7 sm:p-9 text-center flex flex-col items-center justify-between group">
+            <div>
+              <!-- Traditional Festive Thali / Lotus Icon -->
+              <div class="w-16 h-16 mx-auto mb-5 rounded-2xl bg-gradient-to-br from-marigold/25 to-saffron/20 border border-gold flex items-center justify-center text-maroon group-hover:scale-110 transition-transform duration-300">
+                <svg class="w-9 h-9" viewBox="0 0 48 48" fill="none">
+                  <!-- Decorative Festive Thali -->
+                  <circle cx="24" cy="25" r="16" fill="#FFFDF7" stroke="#D4AF37" stroke-width="2.5" />
+                  <circle cx="24" cy="25" r="12" stroke="#E65100" stroke-width="1.2" stroke-dasharray="3 2" />
+                  <!-- Katori Bowls -->
+                  <circle cx="19" cy="21" r="3" fill="#FFB300" />
+                  <circle cx="29" cy="21" r="3" fill="#E65100" />
+                  <circle cx="24" cy="29" r="3.5" fill="#6A1B1A" />
+                  <!-- Rising Aroma -->
+                  <path d="M20 9 Q18 6 20 3" stroke="#E65100" stroke-width="1.6" stroke-linecap="round" />
+                  <path d="M28 9 Q26 6 28 3" stroke="#E65100" stroke-width="1.6" stroke-linecap="round" />
+                </svg>
+              </div>
+
+              <h3 class="font-cinzel text-2xl font-bold text-maroon mb-2">
+                પ્રીતિ ભોજન (ભોજન સમારંભ)
+              </h3>
+
+              <div class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-marigold/20 text-maroon font-semibold text-sm mb-3 border border-marigold/50">
+                <svg class="w-4 h-4 text-saffron" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 12 12 16 14" />
+                </svg>
+                <span>સમય: બપોરે ૧૨:૦૦ કલાકથી</span>
+              </div>
+
+              <p class="text-xs sm:text-sm font-semibold text-maroon mb-3">
+                📍 સુંધલ ગાર્ડન રેસ્ટોરન્ટ, સરગાસણ
+              </p>
+
+              <p class="text-maroon/85 text-sm sm:text-base leading-relaxed">
+                હવનની પૂર્ણાહુતિ બાદ પરંપરાગત સ્વાદિષ્ટ પ્રીતિ ભોજન સમારંભ.
+              </p>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-gold/30 w-full text-xs sm:text-sm text-gold font-semibold">
+              પરંપરાગત સાત્વિક ભોજન અને મિષ્ટાન્ન
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section Divider -->
+      <div class="flex items-center justify-center gap-4 my-4">
+        <span class="h-[1px] flex-1 max-w-[140px] bg-gradient-to-r from-transparent to-gold/70"></span>
+        <span class="text-gold text-lg">❖</span>
+        <span class="h-[1px] flex-1 max-w-[140px] bg-gradient-to-l from-transparent to-gold/70"></span>
+      </div>
+
+      <!-- ================================================================= -->
+      <!-- 3B. FAMILY MEMBERS SECTION (પરિવારજનો)                           -->
+      <!-- ================================================================= -->
+      <section aria-labelledby="family-heading" class="py-10 reveal-section">
+        <div class="text-center mb-8">
+          <p class="text-sm sm:text-base text-saffron font-semibold mb-1">
+            વડીલોના આશીર્વાદ અને સ્નેહ સહ
+          </p>
+          <h2 id="family-heading" class="font-cinzel text-2xl sm:text-3xl font-bold text-maroon">
+            પરિવારજનો
+          </h2>
+        </div>
+
+        <div class="max-w-3xl mx-auto rounded-3xl bg-gradient-to-b from-white via-parchment to-parchmentWarm border-2 border-gold/65 p-6 sm:p-9 shadow-auspicious relative">
+          <!-- Inner Subtle Gold Border -->
+          <div class="absolute inset-2 rounded-2xl border border-gold/30 pointer-events-none"></div>
+
+          <!-- Elders' Blessings Subsection -->
+          <div class="text-center pb-6 mb-6 border-b border-gold/35">
+            <span class="inline-flex items-center gap-1.5 px-4 py-1 rounded-full bg-maroon/10 text-maroon text-xs sm:text-sm font-semibold border border-gold/40 mb-4">
+              <span>🙏 પૂજ્ય વડીલોના શુભાશીર્વાદ સહ</span>
+            </span>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 max-w-2xl mx-auto">
+              <div class="rounded-2xl bg-parchmentWarm/90 border border-gold/45 px-4 py-3.5 text-center shadow-sm">
+                <p class="font-cinzel text-base sm:text-lg font-bold text-maroon">
+                  સ્વ. રણછોડભાઈ નાગરદાસ પટેલ
+                </p>
+              </div>
+              <div class="rounded-2xl bg-parchmentWarm/90 border border-gold/45 px-4 py-3.5 text-center shadow-sm">
+                <p class="font-cinzel text-base sm:text-lg font-bold text-maroon">
+                  સ્વ. કપિલાબેન રણછોડભાઈ પટેલ
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Family Members Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="rounded-2xl bg-white border border-gold/50 px-5 py-4 text-center shadow-sm transition-transform duration-300 md:hover:-translate-y-0.5">
+              <p class="font-cinzel text-base sm:text-lg font-bold text-maroon">
+                શ્રી સંજયકુમાર રણછોડભાઈ પટેલ
+              </p>
+            </div>
+
+            <div class="rounded-2xl bg-white border border-gold/50 px-5 py-4 text-center shadow-sm transition-transform duration-300 md:hover:-translate-y-0.5">
+              <p class="font-cinzel text-base sm:text-lg font-bold text-maroon">
+                શ્રીમતી ગીતાબેન સંજયકુમાર પટેલ
+              </p>
+            </div>
+
+            <div class="rounded-2xl bg-white border border-gold/50 px-5 py-4 text-center shadow-sm transition-transform duration-300 md:hover:-translate-y-0.5">
+              <p class="font-cinzel text-base sm:text-lg font-bold text-saffron">
+                ચિ. મીત સંજયકુમાર પટેલ
+              </p>
+            </div>
+
+            <div class="rounded-2xl bg-white border border-gold/50 px-5 py-4 text-center shadow-sm transition-transform duration-300 md:hover:-translate-y-0.5">
+              <p class="font-cinzel text-base sm:text-lg font-bold text-saffron">
+                ચિ. માનસી સંજયકુમાર પટેલ
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section Divider -->
+      <div class="flex items-center justify-center gap-4 my-4">
+        <span class="h-[1px] flex-1 max-w-[140px] bg-gradient-to-r from-transparent to-gold/70"></span>
+        <span class="text-gold text-lg">❖</span>
+        <span class="h-[1px] flex-1 max-w-[140px] bg-gradient-to-l from-transparent to-gold/70"></span>
+      </div>
+
+      <!-- ================================================================= -->
+      <!-- 4. VENUE & NAVIGATION (DUAL VENUES: HAVAN & LUNCH)                -->
+      <!-- ================================================================= -->
+      <section aria-labelledby="venue-heading" class="py-10 reveal-section">
+        <div class="text-center mb-8">
+          <p class="text-sm sm:text-base text-saffron font-semibold mb-1">
+            હવન અને ભોજન સમારંભના સ્થળો
+          </p>
+          <h2 id="venue-heading" class="font-cinzel text-2xl sm:text-3xl font-bold text-maroon">
+            શુભ સ્થળ અને માર્ગદર્શન
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 max-w-5xl mx-auto">
+          <!-- Venue 1: Pavitra Havan Venue -->
+          <div class="rounded-3xl bg-parchmentWarm border-2 border-gold/60 p-6 sm:p-7 shadow-md flex flex-col justify-between">
+            <div class="space-y-3.5 mb-5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1.5 text-saffron font-semibold text-xs sm:text-sm">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                  <span>૧. પવિત્ર હવન સ્થળ</span>
+                </span>
+                <span class="px-3 py-1 rounded-full bg-saffron/15 text-saffron text-xs font-semibold border border-saffron/25">
+                  સવારે ૯:૦૦ કલાકથી
+                </span>
+              </div>
+
+              <h3 class="font-cinzel text-xl sm:text-2xl font-bold text-maroon">
+                શુભ કેન્ડિડ સોસાયટી
+              </h3>
+
+              <p class="text-maroon/85 text-sm sm:text-base leading-relaxed">
+                બ્લોક - D1, ફ્લેટ - 401, કુડાસણ, ગાંધીનગર - 382421, ગુજરાત, ભારત
+              </p>
+
+              <div class="pt-1">
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Shubh+Candid+Society,+Kudasan,+Gandhinagar+382421"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center justify-center gap-2 w-full sm:w-auto min-h-[48px] px-5 py-3 rounded-2xl bg-gradient-to-r from-saffron via-[#F57C00] to-marigold text-white font-semibold text-sm shadow-md active:brightness-95 md:hover:shadow-lg md:hover:brightness-105 transition-all"
+                >
+                  <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                  </svg>
+                  <span>Google Maps માં ખોલો</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Havan Interactive Map Preview with Touch Scroll Guard -->
+            <div class="map-wrapper map-locked relative rounded-2xl overflow-hidden border-2 border-gold shadow-inner bg-parchment h-56 sm:h-64">
+              <iframe
+                title="શુભ કેન્ડિડ સોસાયટી, કુડાસણ, ગાંધીનગર નકશો"
+                src="https://maps.google.com/maps?q=Shubh%20Candid%20Society,%20Kudasan,%20Gandhinagar%20382421&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                class="w-full h-full border-0"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+              <button
+                type="button"
+                aria-label="નકશો જોવા માટે ટચ કરો"
+                class="map-touch-guard touch-target absolute inset-0 w-full h-full bg-maroon/15 backdrop-blur-[1px] flex items-end justify-center p-3 transition-opacity duration-300 cursor-pointer"
+              >
+                <span class="inline-flex items-center gap-2 min-h-[44px] px-4 py-2 rounded-full bg-maroon/95 text-parchment text-xs sm:text-sm font-semibold border border-gold shadow-lg pointer-events-none">
+                  <svg class="w-4 h-4 text-marigold shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5" />
+                  </svg>
+                  <span>નકશો જોવા માટે ટચ કરો</span>
+                </span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Venue 2: Priti Bhoj (Lunch) Venue -->
+          <div class="rounded-3xl bg-parchmentWarm border-2 border-gold/60 p-6 sm:p-7 shadow-md flex flex-col justify-between">
+            <div class="space-y-3.5 mb-5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1.5 text-maroon font-semibold text-xs sm:text-sm">
+                  <svg class="w-4 h-4 text-saffron" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                  <span>૨. પ્રીતિ ભોજન (ભોજન સમારંભ) સ્થળ</span>
+                </span>
+                <span class="px-3 py-1 rounded-full bg-marigold/25 text-maroon text-xs font-semibold border border-marigold/50">
+                  બપોરે ૧૨:૦૦ કલાકથી
+                </span>
+              </div>
+
+              <h3 class="font-cinzel text-xl sm:text-2xl font-bold text-maroon">
+                સુંધલ ગાર્ડન રેસ્ટોરન્ટ
+              </h3>
+
+              <p class="text-maroon/85 text-sm sm:text-base leading-relaxed">
+                સ્વાગત હોલિડે મોલની પાછળ, સરગાસણ, ગાંધીનગર - 382421, ગુજરાત, ભારત
+              </p>
+
+              <div class="pt-1">
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Sundhal+Garden+Restaurant,+behind+Swagat+Holiday+Mall,+Sargasan,+Gandhinagar+382421"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center justify-center gap-2 w-full sm:w-auto min-h-[48px] px-5 py-3 rounded-2xl bg-gradient-to-r from-maroon via-[#7F201F] to-maroon text-parchment font-semibold text-sm border border-gold shadow-md active:brightness-95 md:hover:shadow-lg md:hover:from-saffron md:hover:to-maroon transition-all"
+                >
+                  <svg class="w-4 h-4 text-marigold shrink-0" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                  </svg>
+                  <span>Google Maps માં ખોલો</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Lunch Interactive Map Preview with Touch Scroll Guard -->
+            <div class="map-wrapper map-locked relative rounded-2xl overflow-hidden border-2 border-gold shadow-inner bg-parchment h-56 sm:h-64">
+              <iframe
+                title="સુંધલ ગાર્ડન રેસ્ટોરન્ટ, સરગાસણ, ગાંધીનગર નકશો"
+                src="https://maps.google.com/maps?q=Sundhal%20Garden%20Restaurant,%20behind%20Swagat%20Holiday%20Mall,%20Sargasan,%20Gandhinagar%20382421&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                class="w-full h-full border-0"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+              <button
+                type="button"
+                aria-label="નકશો જોવા માટે ટચ કરો"
+                class="map-touch-guard touch-target absolute inset-0 w-full h-full bg-maroon/15 backdrop-blur-[1px] flex items-end justify-center p-3 transition-opacity duration-300 cursor-pointer"
+              >
+                <span class="inline-flex items-center gap-2 min-h-[44px] px-4 py-2 rounded-full bg-maroon/95 text-parchment text-xs sm:text-sm font-semibold border border-gold shadow-lg pointer-events-none">
+                  <svg class="w-4 h-4 text-marigold shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5" />
+                  </svg>
+                  <span>નકશો જોવા માટે ટચ કરો</span>
+                </span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section Divider -->
+      <div class="flex items-center justify-center gap-4 my-4">
+        <span class="h-[1px] flex-1 max-w-[140px] bg-gradient-to-r from-transparent to-gold/70"></span>
+        <span class="text-gold text-lg">❖</span>
+        <span class="h-[1px] flex-1 max-w-[140px] bg-gradient-to-l from-transparent to-gold/70"></span>
+      </div>
+
+      <!-- ================================================================= -->
+      <!-- 5. QUICK RSVP & WHATSAPP SHARE                                    -->
+      <!-- ================================================================= -->
+      <section aria-labelledby="rsvp-heading" class="py-10 reveal-section">
+        <div class="text-center mb-8">
+          <p class="text-sm sm:text-base text-saffron font-semibold mb-1">
+            કૃપા કરીને આપની ઉપસ્થિતિ જણાવશો
+          </p>
+          <h2 id="rsvp-heading" class="font-cinzel text-2xl sm:text-3xl font-bold text-maroon">
+            ઉપસ્થિતિની નોંધણી અને શુભેચ્છાઓ
+          </h2>
+          <p class="text-maroon/80 text-sm sm:text-base mt-2 max-w-xl mx-auto">
+            આપની સ્નેહભરી ઉપસ્થિતિ અમારા આ માંગલિક અવસરની શોભા અને આનંદમાં અભિવૃદ્ધિ કરશે.
+          </p>
+        </div>
+
+        <div class="max-w-2xl mx-auto">
+          <!-- RSVP Card -->
+          <div class="rounded-3xl bg-white border-2 border-gold/60 p-6 sm:p-9 shadow-auspicious">
+            <form id="rsvp-form" class="space-y-5">
+              <!-- Guest Name -->
+              <div>
+                <label for="guest-name" class="block text-sm font-semibold text-maroon mb-1.5">
+                  મહેમાનનું નામ <span class="text-saffron">*</span>
+                </label>
+                <input
+                  id="guest-name"
+                  name="guestName"
+                  type="text"
+                  required
+                  placeholder="આપનું પૂરું નામ લખો (દા.ત. રાજેશભાઈ અને પરિવાર)"
+                  class="w-full min-h-[48px] px-4 py-3 text-[16px] rounded-2xl bg-parchment border border-gold/60 text-maroon placeholder-maroon/40 focus:outline-none focus:ring-2 focus:ring-saffron/40 focus:border-saffron transition"
+                />
+              </div>
+
+              <!-- Number of Attendees Stepper & Attendance Toggle -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="guest-count" class="block text-sm font-semibold text-maroon mb-1.5">
+                    પધારનાર સભ્યોની સંખ્યા
+                  </label>
+                  <div class="flex items-center rounded-2xl bg-parchment border border-gold/60 overflow-hidden min-h-[48px]">
+                    <button
+                      id="guest-decrement"
+                      type="button"
+                      aria-label="સભ્યોની સંખ્યા ઘટાડો"
+                      class="w-12 min-h-[48px] flex items-center justify-center text-maroon font-bold text-xl bg-parchmentWarm active:bg-marigold/30 md:hover:bg-marigold/20 border-r border-gold/40 select-none"
+                    >
+                      −
+                    </button>
+                    <input
+                      id="guest-count"
+                      name="attendeesCount"
+                      type="number"
+                      inputmode="numeric"
+                      min="1"
+                      max="25"
+                      value="2"
+                      required
+                      class="w-full min-h-[48px] px-2 py-2 text-center text-[16px] font-semibold bg-transparent text-maroon focus:outline-none"
+                    />
+                    <button
+                      id="guest-increment"
+                      type="button"
+                      aria-label="સભ્યોની સંખ્યા વધારો"
+                      class="w-12 min-h-[48px] flex items-center justify-center text-maroon font-bold text-xl bg-parchmentWarm active:bg-marigold/30 md:hover:bg-marigold/20 border-l border-gold/40 select-none"
+                    >
+                      +
+                    </button>
+                  </div>
+                </div>
+
+                <div>
+                  <span class="block text-sm font-semibold text-maroon mb-1.5">
+                    શું આપ પધારી રહ્યા છો?
+                  </span>
+                  <div class="grid grid-cols-2 gap-2.5">
+                    <label class="cursor-pointer touch-press">
+                      <input
+                        type="radio"
+                        name="attending"
+                        value="Yes"
+                        checked
+                        class="peer sr-only"
+                      />
+                      <div class="min-h-[48px] flex items-center justify-center py-2.5 px-3 rounded-2xl text-center text-xs sm:text-sm font-semibold border border-gold/60 bg-parchment text-maroon peer-checked:bg-maroon peer-checked:text-parchment peer-checked:border-maroon transition">
+                        હા, ચોક્કસ આવીશું
+                      </div>
+                    </label>
+
+                    <label class="cursor-pointer touch-press">
+                      <input
+                        type="radio"
+                        name="attending"
+                        value="No"
+                        class="peer sr-only"
+                      />
+                      <div class="min-h-[48px] flex items-center justify-center py-2.5 px-3 rounded-2xl text-center text-xs sm:text-sm font-semibold border border-gold/60 bg-parchment text-maroon peer-checked:bg-saffron peer-checked:text-white peer-checked:border-saffron transition">
+                        માફ કરશો, આવી શકાશે નહીં
+                      </div>
+                    </label>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Optional Wishes -->
+              <div>
+                <label for="guest-wishes" class="block text-sm font-semibold text-maroon mb-1.5">
+                  શુભેચ્છા સંદેશ <span class="text-maroon/55 font-normal">(વૈકલ્પિક)</span>
+                </label>
+                <textarea
+                  id="guest-wishes"
+                  name="guestWishes"
+                  rows="2"
+                  placeholder="આપની મંગલ શુભેચ્છાઓ લખો..."
+                  class="w-full px-4 py-2.5 text-[16px] rounded-2xl bg-parchment border border-gold/60 text-maroon placeholder-maroon/40 focus:outline-none focus:ring-2 focus:ring-saffron/40 focus:border-saffron transition"
+                ></textarea>
+              </div>
+
+              <!-- Submit & Share Buttons -->
+              <div class="pt-2 flex flex-col sm:flex-row gap-3.5">
+                <button
+                  type="submit"
+                  class="flex-1 min-h-[48px] inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-gradient-to-r from-maroon via-[#7F201F] to-maroon text-parchment font-semibold text-base border border-gold shadow-lg active:brightness-95 md:hover:from-saffron md:hover:to-maroon transition-all duration-300 cursor-pointer"
+                >
+                  <span>ઉપસ્થિતિ નોંધાવો</span>
+                  <svg class="w-5 h-5 text-marigold shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                </button>
+
+                <button
+                  id="whatsapp-share-btn"
+                  type="button"
+                  class="min-h-[48px] inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-2xl bg-[#1E7E34] active:bg-[#19692C] md:hover:bg-[#19692C] text-white font-semibold text-base shadow-lg transition-all duration-300 cursor-pointer"
+                >
+                  <!-- WhatsApp Icon -->
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                    <path d="M12 2C6.486 2 2 6.486 2 12c0 1.855.506 3.593 1.387 5.086L2 22l5.063-1.328A9.936 9.936 0 0012 22c5.514 0 10-4.486 10-10S17.514 2 12 2zm0 18.182c-1.635 0-3.164-.482-4.446-1.31l-.319-.206-3.004.788.802-2.928-.226-.337A8.147 8.147 0 013.818 12c0-4.512 3.67-8.182 8.182-8.182s8.182 3.67 8.182 8.182-3.67 8.182-8.182 8.182z"/>
+                  </svg>
+                  <span>વોટ્સએપ પર શેર કરો</span>
+                </button>
+              </div>
+            </form>
+
+            <!-- RSVP Confirmation Banner (Hidden until submitted) -->
+            <div
+              id="rsvp-confirmation"
+              class="hidden mt-6 p-5 rounded-2xl bg-gradient-to-r from-marigold/20 via-parchmentWarm to-saffron/15 border border-gold text-center animate-fade-in"
+            >
+              <div class="w-12 h-12 mx-auto mb-2 rounded-full bg-saffron text-white flex items-center justify-center shadow">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+              </div>
+              <h3 id="rsvp-confirm-title" class="font-cinzel text-xl font-bold text-maroon">
+                ધન્યવાદ! આપની નોંધણી થઈ ગઈ છે
+              </h3>
+              <p id="rsvp-confirm-desc" class="text-sm text-maroon/85 mt-1"></p>
+              <button
+                id="rsvp-reset-btn"
+                type="button"
+                class="mt-3 text-xs sm:text-sm font-semibold text-saffron hover:text-maroon underline underline-offset-4"
+              >
+                અન્ય સભ્યની નોંધણી કરો
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer Blessing -->
+      <footer class="pt-8 pb-2 text-center border-t border-gold/30 mt-6">
+        <p class="font-sanskrit text-maroon/90 text-base sm:text-lg mb-1">
+          ॥ सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः ॥
+        </p>
+        <p class="text-xs sm:text-sm text-maroon/75">
+          સ્નેહાધીન: <span class="font-semibold text-maroon">સંજયકુમાર રણછોડભાઈ પટેલ</span> • ૧૩ ડિસેમ્બર ૨૦૨૬
+        </p>
+      </footer>
+    </div>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- INTERACTIVE SCRIPTS: CURTAIN, PARTICLES, WEB AUDIO, COUNTDOWN, RSVP   -->
+  <!-- ===================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      /* -------------------------------------------------------------------
+       * 1. OPENING CURTAIN / ENVELOPE REVEAL (TOUCH, SWIPE & CLICK)
+       * ------------------------------------------------------------------- */
+      const curtainOverlay = document.getElementById('curtain');
+      let isCurtainOpened = false;
+      let touchStartY = 0;
+
+      // Lock background scroll only while curtain is closed
+      document.documentElement.style.overflow = 'hidden';
+      document.body.style.overflow = 'hidden';
+
+      function openInvitationCurtain() {
+        if (isCurtainOpened) return;
+        isCurtainOpened = true;
+
+        // Immediately release pointer events and unlock page scrolling
+        curtainOverlay.style.pointerEvents = 'none';
+        curtainOverlay.classList.add('curtain-opened');
+        document.documentElement.style.overflow = 'auto';
+        document.body.style.overflow = 'auto';
+
+        // Unlock & start devotional background music synchronously inside user gesture
+        startDevotionalAudio();
+      }
+
+      curtainOverlay.addEventListener('click', (e) => {
+        e.preventDefault();
+        openInvitationCurtain();
+      });
+
+      curtainOverlay.addEventListener(
+        'touchstart',
+        (e) => {
+          if (e.touches && e.touches.length > 0) {
+            touchStartY = e.touches[0].clientY;
+          }
+          // Pre-unlock AudioContext synchronously on first finger contact for iOS Safari
+          unlockAudioContextSync();
+        },
+        { passive: true }
+      );
+
+      curtainOverlay.addEventListener(
+        'touchmove',
+        (e) => {
+          if (isCurtainOpened || !e.touches || e.touches.length === 0) return;
+          const deltaY = touchStartY - e.touches[0].clientY;
+          // Open immediately on upward swipe > 35px
+          if (deltaY > 35) {
+            openInvitationCurtain();
+          }
+        },
+        { passive: true }
+      );
+
+      curtainOverlay.addEventListener(
+        'touchend',
+        (e) => {
+          if (isCurtainOpened) return;
+          e.preventDefault();
+          openInvitationCurtain();
+        },
+        { passive: false }
+      );
+
+      curtainOverlay.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openInvitationCurtain();
+        }
+      });
+
+      // Also reveal curtain if user scrolls with mouse wheel
+      window.addEventListener('wheel', openInvitationCurtain, { passive: true });
+      window.addEventListener('scroll', openInvitationCurtain, { passive: true });
+
+      /* -------------------------------------------------------------------
+       * 2. MEDITATIVE "OM... OM..." (ॐ) VOCAL FORMANT & TEMPLE DRONE SYNTH
+       * ------------------------------------------------------------------- */
+      const audioBtn = document.getElementById('audio-toggle');
+      const audioLabel = document.getElementById('audio-label');
+      let audioCtx = null;
+      let masterGain = null;
+      let isAudioPlaying = false;
+      let melodyTimer = null;
+
+      // Traditional Cosmic Om Fundamental (C#3 / ~136.1 Hz), Fifth (204.15 Hz), and Octave (272.2 Hz)
+      const OM_FUNDAMENTAL = 136.1;
+      const OM_FIFTH = 204.15;
+      const OM_OCTAVE = 272.2;
+
+      function initWebAudio() {
+        if (audioCtx) return;
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContextClass) return;
+
+        audioCtx = new AudioContextClass();
+        masterGain = audioCtx.createGain();
+        masterGain.gain.setValueAtTime(0.0001, audioCtx.currentTime);
+        masterGain.connect(audioCtx.destination);
+
+        // Deep, Warm Continuous Tanpura / Sacred Om Drone Foundation
+        const droneLayers = [
+          { freq: OM_FUNDAMENTAL * 0.5, type: 'sine', gain: 0.08, cutoff: 260 },
+          { freq: OM_FUNDAMENTAL, type: 'triangle', gain: 0.065, cutoff: 380 },
+          { freq: OM_FIFTH, type: 'sine', gain: 0.032, cutoff: 440 },
+        ];
+
+        droneLayers.forEach((layer) => {
+          const osc = audioCtx.createOscillator();
+          const filter = audioCtx.createBiquadFilter();
+          const droneGain = audioCtx.createGain();
+
+          osc.type = layer.type;
+          osc.frequency.setValueAtTime(layer.freq, audioCtx.currentTime);
+
+          filter.type = 'lowpass';
+          filter.frequency.setValueAtTime(layer.cutoff, audioCtx.currentTime);
+
+          droneGain.gain.setValueAtTime(layer.gain, audioCtx.currentTime);
+
+          osc.connect(filter);
+          filter.connect(droneGain);
+          droneGain.connect(masterGain);
+          osc.start();
+        });
+      }
+
+      function unlockAudioContextSync() {
+        try {
+          initWebAudio();
+          if (audioCtx && audioCtx.state === 'suspended') {
+            audioCtx.resume();
+          }
+        } catch (err) {
+          // Ignore until next user gesture
+        }
+      }
+
+      function triggerTempleBellShimmer(startTime) {
+        if (!audioCtx || !masterGain) return;
+        // Soft meditative singing bowl / temple bell overtones
+        const bellPartials = [
+          { freq: OM_OCTAVE * 2, amp: 0.018, decay: 4.5 },
+          { freq: OM_OCTAVE * 3, amp: 0.011, decay: 3.4 },
+          { freq: OM_OCTAVE * 4.5, amp: 0.006, decay: 2.2 },
+        ];
+
+        bellPartials.forEach((partial) => {
+          const osc = audioCtx.createOscillator();
+          const bellGain = audioCtx.createGain();
+
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(partial.freq, startTime);
+
+          bellGain.gain.setValueAtTime(0.0001, startTime);
+          bellGain.gain.linearRampToValueAtTime(partial.amp, startTime + 0.12);
+          bellGain.gain.exponentialRampToValueAtTime(0.0001, startTime + partial.decay);
+
+          osc.connect(bellGain);
+          bellGain.connect(masterGain);
+
+          osc.start(startTime);
+          osc.stop(startTime + partial.decay + 0.1);
+        });
+      }
+
+      function playOmChantCycle() {
+        if (!audioCtx || !isAudioPlaying) return;
+
+        const now = audioCtx.currentTime;
+        const chantDuration = 7.4; // 7.4s resonant Om + ~1.6s peaceful breath pause = 9.0s cycle
+
+        // Subtle temple singing bowl shimmer at the start of each Om breath
+        triggerTempleBellShimmer(now + 0.15);
+
+        // Dual vocal-tract formant filters (F1 & F2) morphing smoothly: "Aaa" -> "Ooo" -> "Mmm"
+        const formant1 = audioCtx.createBiquadFilter();
+        formant1.type = 'bandpass';
+        formant1.Q.setValueAtTime(4.8, now);
+
+        const formant2 = audioCtx.createBiquadFilter();
+        formant2.type = 'bandpass';
+        formant2.Q.setValueAtTime(6.0, now);
+
+        // Warm lowpass smoothing filter to prevent any harsh buzz
+        const warmthFilter = audioCtx.createBiquadFilter();
+        warmthFilter.type = 'lowpass';
+        warmthFilter.frequency.setValueAtTime(1450, now);
+        warmthFilter.frequency.linearRampToValueAtTime(920, now + 3.2);
+        warmthFilter.frequency.linearRampToValueAtTime(520, now + chantDuration);
+
+        // Formant F1 trajectory: Open 'Aaa' (~700Hz) -> Rounded 'Ooo' (~380Hz) -> Nasal 'Mmm' (~260Hz)
+        formant1.frequency.setValueAtTime(700, now);
+        formant1.frequency.linearRampToValueAtTime(680, now + 1.4);
+        formant1.frequency.exponentialRampToValueAtTime(380, now + 3.4);
+        formant1.frequency.exponentialRampToValueAtTime(260, now + 5.2);
+        formant1.frequency.setValueAtTime(260, now + chantDuration);
+
+        // Formant F2 trajectory: 'Aaa' (~1150Hz) -> 'Ooo' (~750Hz) -> Nasal 'Mmm' resonance (~2200Hz)
+        formant2.frequency.setValueAtTime(1150, now);
+        formant2.frequency.linearRampToValueAtTime(1100, now + 1.4);
+        formant2.frequency.exponentialRampToValueAtTime(750, now + 3.4);
+        formant2.frequency.exponentialRampToValueAtTime(1850, now + 5.6);
+        formant2.frequency.setValueAtTime(1850, now + chantDuration);
+
+        const f1Gain = audioCtx.createGain();
+        f1Gain.gain.setValueAtTime(0.65, now);
+
+        const f2Gain = audioCtx.createGain();
+        f2Gain.gain.setValueAtTime(0.28, now);
+        f2Gain.gain.linearRampToValueAtTime(0.14, now + 4.8);
+
+        // Breath envelope for the Om chant
+        const chantGain = audioCtx.createGain();
+        chantGain.gain.setValueAtTime(0.0001, now);
+        chantGain.gain.linearRampToValueAtTime(0.22, now + 1.35); // Gentle breath swell in
+        chantGain.gain.setValueAtTime(0.22, now + 4.6); // Sustained "Ooo-Mmm" resonance
+        chantGain.gain.exponentialRampToValueAtTime(0.0001, now + chantDuration); // Peaceful fade out
+
+        // Natural vocal vibrato LFO (~4.5 Hz, subtle pitch depth)
+        const vibratoLfo = audioCtx.createOscillator();
+        const vibratoDepth = audioCtx.createGain();
+        vibratoLfo.type = 'sine';
+        vibratoLfo.frequency.setValueAtTime(4.5, now);
+        vibratoDepth.gain.setValueAtTime(1.4, now);
+        vibratoLfo.connect(vibratoDepth);
+
+        // Choir/Solo warm glottal voices (fundamental + slight chorus detune + octave harmonic)
+        const voices = [
+          { freq: OM_FUNDAMENTAL, type: 'sawtooth', amp: 0.55 },
+          { freq: OM_FUNDAMENTAL * 1.003, type: 'triangle', amp: 0.45 },
+          { freq: OM_OCTAVE, type: 'sine', amp: 0.25 },
+        ];
+
+        voices.forEach((v) => {
+          const osc = audioCtx.createOscillator();
+          const vGain = audioCtx.createGain();
+
+          osc.type = v.type;
+          osc.frequency.setValueAtTime(v.freq, now);
+          vGain.gain.setValueAtTime(v.amp, now);
+
+          vibratoDepth.connect(osc.frequency);
+          osc.connect(vGain);
+          vGain.connect(formant1);
+          vGain.connect(formant2);
+
+          osc.start(now);
+          osc.stop(now + chantDuration + 0.15);
+        });
+
+        vibratoLfo.start(now);
+        vibratoLfo.stop(now + chantDuration + 0.15);
+
+        formant1.connect(f1Gain);
+        formant2.connect(f2Gain);
+        f1Gain.connect(warmthFilter);
+        f2Gain.connect(warmthFilter);
+        warmthFilter.connect(chantGain);
+        chantGain.connect(masterGain);
+      }
+
+      function startDevotionalAudio() {
+        try {
+          unlockAudioContextSync();
+          if (!audioCtx) return;
+
+          if (!isAudioPlaying) {
+            isAudioPlaying = true;
+            masterGain.gain.cancelScheduledValues(audioCtx.currentTime);
+            masterGain.gain.linearRampToValueAtTime(0.85, audioCtx.currentTime + 1.2);
+
+            playOmChantCycle();
+            clearInterval(melodyTimer);
+            melodyTimer = setInterval(playOmChantCycle, 9000);
+
+            audioBtn.classList.add('audio-playing');
+            audioLabel.textContent = 'સંગીત ચાલુ';
+          }
+        } catch (err) {
+          console.warn('Audio playback waiting for explicit user click:', err);
+        }
+      }
+
+      function stopDevotionalAudio() {
+        if (!audioCtx || !isAudioPlaying) return;
+        isAudioPlaying = false;
+        masterGain.gain.cancelScheduledValues(audioCtx.currentTime);
+        masterGain.gain.linearRampToValueAtTime(0.0001, audioCtx.currentTime + 0.6);
+        clearInterval(melodyTimer);
+        audioBtn.classList.remove('audio-playing');
+        audioLabel.textContent = 'સંગીત બંધ';
+      }
+
+      audioBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (isAudioPlaying) {
+          stopDevotionalAudio();
+        } else {
+          startDevotionalAudio();
+        }
+      });
+
+      /* -------------------------------------------------------------------
+       * 2B. EMBEDDED GOOGLE MAPS TOUCH SCROLL GUARD
+       * ------------------------------------------------------------------- */
+      const mapWrappers = document.querySelectorAll('.map-wrapper');
+      mapWrappers.forEach((wrapper) => {
+        const guardBtn = wrapper.querySelector('.map-touch-guard');
+        if (!guardBtn) return;
+
+        guardBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          // Re-lock other maps and unlock tapped map
+          mapWrappers.forEach((other) => {
+            if (other !== wrapper) {
+              other.classList.remove('map-unlocked');
+              other.classList.add('map-locked');
+            }
+          });
+          wrapper.classList.remove('map-locked');
+          wrapper.classList.add('map-unlocked');
+        });
+      });
+
+      // Re-lock maps when touching outside so page scroll never stays trapped
+      document.addEventListener(
+        'touchstart',
+        (e) => {
+          mapWrappers.forEach((wrapper) => {
+            if (!wrapper.contains(e.target)) {
+              wrapper.classList.remove('map-unlocked');
+              wrapper.classList.add('map-locked');
+            }
+          });
+        },
+        { passive: true }
+      );
+
+      /* -------------------------------------------------------------------
+       * 3. AMBIENT PARTICLES: MARIGOLD PETALS & SACRED HAVAN EMBERS
+       * ------------------------------------------------------------------- */
+      const ambientCanvas = document.getElementById('ambient-canvas');
+      const aCtx = ambientCanvas.getContext('2d');
+      let width = (ambientCanvas.width = window.innerWidth);
+      let height = (ambientCanvas.height = window.innerHeight);
+
+      window.addEventListener('resize', () => {
+        width = ambientCanvas.width = window.innerWidth;
+        height = ambientCanvas.height = window.innerHeight;
+      });
+
+      const petals = [];
+      const embers = [];
+      const petalColors = ['#FFB300', '#FFA000', '#FF8F00', '#E65100', '#FFD54F'];
+
+      function createPetal(initialY) {
+        return {
+          x: Math.random() * width,
+          y: initialY !== undefined ? initialY : -20,
+          size: 5 + Math.random() * 6,
+          speedY: 0.45 + Math.random() * 0.75,
+          speedX: (Math.random() - 0.5) * 0.6,
+          angle: Math.random() * Math.PI * 2,
+          spin: (Math.random() - 0.5) * 0.025,
+          swayOffset: Math.random() * Math.PI * 2,
+          color: petalColors[Math.floor(Math.random() * petalColors.length)],
+          opacity: 0.45 + Math.random() * 0.35,
+        };
+      }
+
+      function createEmber(initialY) {
+        return {
+          x: Math.random() * width,
+          y: initialY !== undefined ? initialY : height + 10,
+          radius: 1.2 + Math.random() * 2.2,
+          speedY: -(0.35 + Math.random() * 0.65),
+          drift: (Math.random() - 0.5) * 0.4,
+          alpha: 0.25 + Math.random() * 0.55,
+          pulseSpeed: 0.02 + Math.random() * 0.03,
+          phase: Math.random() * Math.PI * 2,
+        };
+      }
+
+      const petalCount = Math.min(28, Math.floor(width / 45));
+      const emberCount = Math.min(24, Math.floor(width / 55));
+
+      for (let i = 0; i < petalCount; i++) petals.push(createPetal(Math.random() * height));
+      for (let i = 0; i < emberCount; i++) embers.push(createEmber(Math.random() * height));
+
+      function drawMarigoldPetal(ctx, p) {
+        ctx.save();
+        ctx.translate(p.x, p.y);
+        ctx.rotate(p.angle);
+        ctx.globalAlpha = p.opacity;
+        ctx.fillStyle = p.color;
+
+        // Ruffled marigold petal silhouette
+        ctx.beginPath();
+        ctx.moveTo(0, -p.size);
+        ctx.bezierCurveTo(p.size * 0.9, -p.size * 0.6, p.size * 0.8, p.size * 0.7, 0, p.size);
+        ctx.bezierCurveTo(-p.size * 0.8, p.size * 0.7, -p.size * 0.9, -p.size * 0.6, 0, -p.size);
+        ctx.fill();
+        ctx.restore();
+      }
+
+      function animateAmbientParticles(time) {
+        aCtx.clearRect(0, 0, width, height);
+
+        // Update & draw marigold petals
+        for (let i = 0; i < petals.length; i++) {
+          const p = petals[i];
+          p.y += p.speedY;
+          p.x += p.speedX + Math.sin(time * 0.001 + p.swayOffset) * 0.35;
+          p.angle += p.spin;
+
+          drawMarigoldPetal(aCtx, p);
+
+          if (p.y > height + 25) {
+            petals[i] = createPetal(-15);
+          }
+        }
+
+        // Update & draw glowing Havan embers
+        for (let i = 0; i < embers.length; i++) {
+          const e = embers[i];
+          e.y += e.speedY;
+          e.x += e.drift + Math.cos(time * 0.0015 + e.phase) * 0.25;
+          const glowAlpha = e.alpha * (0.65 + 0.35 * Math.sin(time * e.pulseSpeed + e.phase));
+
+          aCtx.save();
+          aCtx.beginPath();
+          const grad = aCtx.createRadialGradient(e.x, e.y, 0, e.x, e.y, e.radius * 3);
+          grad.addColorStop(0, `rgba(255, 213, 79, ${glowAlpha})`);
+          grad.addColorStop(0.5, `rgba(230, 81, 0, ${glowAlpha * 0.6})`);
+          grad.addColorStop(1, 'rgba(230, 81, 0, 0)');
+          aCtx.fillStyle = grad;
+          aCtx.arc(e.x, e.y, e.radius * 3, 0, Math.PI * 2);
+          aCtx.fill();
+          aCtx.restore();
+
+          if (e.y < -20) {
+            embers[i] = createEmber(height + 15);
+          }
+        }
+
+        requestAnimationFrame(animateAmbientParticles);
+      }
+      requestAnimationFrame(animateAmbientParticles);
+
+      /* -------------------------------------------------------------------
+       * 4. SCROLL FADE-UP TRANSITIONS (INTERSECTION OBSERVER)
+       * ------------------------------------------------------------------- */
+      const revealElements = document.querySelectorAll('.reveal-section');
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+            }
+          });
+        },
+        { threshold: 0.14 }
+      );
+      revealElements.forEach((el) => observer.observe(el));
+
+      /* -------------------------------------------------------------------
+       * 5. LIVE COUNTDOWN TIMER TO 13/12/2026 9:00 AM IST
+       * ------------------------------------------------------------------- */
+      const targetDate = new Date('2026-12-13T09:00:00+05:30').getTime();
+      const elDays = document.getElementById('cd-days');
+      const elHours = document.getElementById('cd-hours');
+      const elMinutes = document.getElementById('cd-minutes');
+      const elSeconds = document.getElementById('cd-seconds');
+      const elStatus = document.getElementById('countdown-status');
+
+      function updateCountdown() {
+        const now = Date.now();
+        const distance = targetDate - now;
+
+        if (distance <= 0) {
+          elDays.textContent = '00';
+          elHours.textContent = '00';
+          elMinutes.textContent = '00';
+          elSeconds.textContent = '00';
+          elStatus.textContent = 'પવિત્ર હવન સમારંભનો શુભ પ્રારંભ થઈ ચૂક્યો છે! 🙏';
+          return;
+        }
+
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+        elDays.textContent = String(days).padStart(2, '0');
+        elHours.textContent = String(hours).padStart(2, '0');
+        elMinutes.textContent = String(minutes).padStart(2, '0');
+        elSeconds.textContent = String(seconds).padStart(2, '0');
+      }
+
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      /* -------------------------------------------------------------------
+       * 6. CELEBRATORY FLOWER SHOWER ANIMATION & RSVP FORM HANDLING
+       * ------------------------------------------------------------------- */
+      const celebCanvas = document.getElementById('celebration-canvas');
+      const cCtx = celebCanvas.getContext('2d');
+      let burstParticles = [];
+      let burstAnimationId = null;
+
+      function triggerFlowerShower() {
+        celebCanvas.width = window.innerWidth;
+        celebCanvas.height = window.innerHeight;
+        burstParticles = [];
+
+        const colors = ['#FFB300', '#E65100', '#FFD54F', '#D4AF37', '#FF6F00', '#C62828'];
+        const total = 130;
+
+        for (let i = 0; i < total; i++) {
+          burstParticles.push({
+            x: Math.random() * celebCanvas.width,
+            y: -20 - Math.random() * (celebCanvas.height * 0.5),
+            size: 7 + Math.random() * 8,
+            speedY: 2.5 + Math.random() * 4.2,
+            speedX: (Math.random() - 0.5) * 3.5,
+            rotation: Math.random() * Math.PI * 2,
+            rotSpeed: (Math.random() - 0.5) * 0.12,
+            color: colors[Math.floor(Math.random() * colors.length)],
+            isGoldSpark: Math.random() > 0.72,
+          });
+        }
+
+        if (burstAnimationId) cancelAnimationFrame(burstAnimationId);
+
+        function renderFlowerShower() {
+          cCtx.clearRect(0, 0, celebCanvas.width, celebCanvas.height);
+          let activeCount = 0;
+
+          for (let i = 0; i < burstParticles.length; i++) {
+            const p = burstParticles[i];
+            p.y += p.speedY;
+            p.x += p.speedX + Math.sin(p.y * 0.02) * 1.1;
+            p.rotation += p.rotSpeed;
+
+            if (p.y < celebCanvas.height + 30) {
+              activeCount++;
+              cCtx.save();
+              cCtx.translate(p.x, p.y);
+              cCtx.rotate(p.rotation);
+              cCtx.fillStyle = p.color;
+
+              if (p.isGoldSpark) {
+                // Four-point golden star sparkle
+                cCtx.beginPath();
+                cCtx.moveTo(0, -p.size * 0.8);
+                cCtx.lineTo(p.size * 0.25, -p.size * 0.25);
+                cCtx.lineTo(p.size * 0.8, 0);
+                cCtx.lineTo(p.size * 0.25, p.size * 0.25);
+                cCtx.lineTo(0, p.size * 0.8);
+                cCtx.lineTo(-p.size * 0.25, p.size * 0.25);
+                cCtx.lineTo(-p.size * 0.8, 0);
+                cCtx.lineTo(-p.size * 0.25, -p.size * 0.25);
+                cCtx.closePath();
+                cCtx.fill();
+              } else {
+                // Festive Marigold / Rose Petal
+                cCtx.beginPath();
+                cCtx.moveTo(0, -p.size);
+                cCtx.bezierCurveTo(p.size, -p.size * 0.5, p.size * 0.9, p.size * 0.8, 0, p.size);
+                cCtx.bezierCurveTo(-p.size * 0.9, p.size * 0.8, -p.size, -p.size * 0.5, 0, -p.size);
+                cCtx.fill();
+              }
+              cCtx.restore();
+            }
+          }
+
+          if (activeCount > 0) {
+            burstAnimationId = requestAnimationFrame(renderFlowerShower);
+          } else {
+            cCtx.clearRect(0, 0, celebCanvas.width, celebCanvas.height);
+          }
+        }
+
+        renderFlowerShower();
+      }
+
+      const rsvpForm = document.getElementById('rsvp-form');
+      const rsvpConfirmation = document.getElementById('rsvp-confirmation');
+      const rsvpConfirmTitle = document.getElementById('rsvp-confirm-title');
+      const rsvpConfirmDesc = document.getElementById('rsvp-confirm-desc');
+      const rsvpResetBtn = document.getElementById('rsvp-reset-btn');
+      const guestCountInput = document.getElementById('guest-count');
+      const guestDecrementBtn = document.getElementById('guest-decrement');
+      const guestIncrementBtn = document.getElementById('guest-increment');
+
+      function toGujaratiDigits(num) {
+        const gujDigits = ['૦', '૧', '૨', '૩', '૪', '૫', '૬', '૭', '૮', '૯'];
+        return String(num).replace(/\d/g, (d) => gujDigits[Number(d)]);
+      }
+
+      if (guestDecrementBtn && guestIncrementBtn && guestCountInput) {
+        guestDecrementBtn.addEventListener('click', () => {
+          const current = parseInt(guestCountInput.value, 10) || 1;
+          if (current > 1) guestCountInput.value = current - 1;
+        });
+        guestIncrementBtn.addEventListener('click', () => {
+          const current = parseInt(guestCountInput.value, 10) || 1;
+          if (current < 25) guestCountInput.value = current + 1;
+        });
+      }
+
+      rsvpForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const guestName = document.getElementById('guest-name').value.trim();
+        const rawCount = Math.max(1, parseInt(guestCountInput.value, 10) || 1);
+        const attendees = toGujaratiDigits(rawCount);
+        const attending = rsvpForm.querySelector('input[name="attending"]:checked').value;
+
+        triggerFlowerShower();
+
+        rsvpForm.classList.add('hidden');
+        rsvpConfirmation.classList.remove('hidden');
+
+        if (attending === 'Yes') {
+          rsvpConfirmTitle.textContent = `ધન્યવાદ, ${guestName}!`;
+          rsvpConfirmDesc.textContent = `૧૩ ડિસેમ્બર ૨૦૨૬ ના રોજ યોજાનાર શુભ હવન અને પ્રીતિ ભોજનમાં આપના (${attendees} ${
+            rawCount === 1 ? 'સભ્ય' : 'સભ્યો'
+          }) સ્વાગત માટે અમે આતુર છીએ.`;
+        } else {
+          rsvpConfirmTitle.textContent = `આભાર, ${guestName}`;
+          rsvpConfirmDesc.textContent =
+            'આ માંગલિક પ્રસંગે અમને આપની ખોટ સાલશે, આપની મંગલ શુભેચ્છાઓ બદલ હૃદયપૂર્વક આભાર.';
+        }
+      });
+
+      rsvpResetBtn.addEventListener('click', () => {
+        rsvpForm.reset();
+        if (guestCountInput) guestCountInput.value = 2;
+        rsvpConfirmation.classList.add('hidden');
+        rsvpForm.classList.remove('hidden');
+      });
+
+      /* -------------------------------------------------------------------
+       * 7. WHATSAPP INVITATION SHARE BUTTON
+       * ------------------------------------------------------------------- */
+      const whatsappShareBtn = document.getElementById('whatsapp-share-btn');
+      whatsappShareBtn.addEventListener('click', () => {
+        const pageUrl = window.location.href;
+
+        const message =
+          `॥ ॐ श्री गणेशाय नमः ॥\n\n` +
+          `*સંજયકુમાર રણછોડભાઈ પટેલ* તરફથી *શુભ હવન અને પ્રીતિ ભોજન (ભોજન સમારંભ)* માં આપશ્રીને સહપરિવાર ભાવભર્યું આમંત્રણ છે.\n\n` +
+          `📅 *તારીખ:* રવિવાર, ૧૩ ડિસેમ્બર ૨૦૨૬\n\n` +
+          `🔥 *પવિત્ર હવન:* સવારે ૯:૦૦ કલાકથી\n` +
+          `📍 *હવન સ્થળ:* શુભ કેન્ડિડ સોસાયટી, બ્લોક - D1, ફ્લેટ - 401, કુડાસણ, ગાંધીનગર - 382421\n\n` +
+          `🍽️ *પ્રીતિ ભોજન (ભોજન સમારંભ):* બપોરે ૧૨:૦૦ કલાકથી\n` +
+          `📍 *ભોજન સ્થળ:* સુંધલ ગાર્ડન રેસ્ટોરન્ટ, સ્વાગત હોલિડે મોલની પાછળ, સરગાસણ, ગાંધીનગર - 382421\n\n` +
+          `ડિજિટલ આમંત્રણ પત્રિકા જોવા અને ઉપસ્થિતિ નોંધાવવા માટે લિંક ખોલો:\n${pageUrl}`;
+
+        const whatsappUrl = `https://wa.me/?text=${encodeURIComponent(message)}`;
+        window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+      });
+    })();
+  </script>
+</body>
+</html>
